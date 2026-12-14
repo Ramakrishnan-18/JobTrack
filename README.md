@@ -310,17 +310,17 @@ All responses follow a consistent JSON structure:
 
 ```json
 {
-  "companyName": "Frigga Cloud Labs",
+  "companyName": "Google",
   "jobRole": "Software Developer Intern",
-  "location": "Remote",
+  "jobLocation": "Bangalore",
   "jobType": "Internship",
-  "applicationDate": "2026-12-10",
-  "status": "Interview",
-  "salary": "$1,500/mo",
-  "description": "Full stack MERN engineering internship",
-  "applicationUrl": "https://friggacloudlabs.example.com/careers",
-  "interviewDate": "2026-12-20T10:30:00.000Z",
-  "notes": "Submitted portfolio and GitHub repositories"
+  "applicationDate": "2026-12-14",
+  "applicationStatus": "Applied",
+  "salaryOrStipend": "15000",
+  "interviewDateTime": null,
+  "applicationUrl": "https://careers.google.com/",
+  "jobDescription": "Software development internship",
+  "notes": "Postman API testing"
 }
 ```
 
